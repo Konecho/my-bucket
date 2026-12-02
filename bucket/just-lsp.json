@@ -2,9 +2,9 @@
     "homepage": "https://github.com/terror/just-lsp/",
     "description": "A language server for just",
     "license": "CC0-1.0",
-    "version": "0.12.0",
-    "url": "https://github.com/terror/just-lsp/releases/download/0.12.0/just-lsp-0.12.0-x86_64-pc-windows-msvc.zip",
-    "hash": "e001c0d991893f7e4b3459971a592e72d34f5c501852ca0f96c6f10860be3277",
+    "version": "0.13.0",
+    "url": "https://github.com/terror/just-lsp/releases/download/0.13.0/just-lsp-0.13.0-x86_64-pc-windows-msvc.zip",
+    "hash": "9cf07382fde78b78a8f0b5e66185fd106c544643c084f6cddffbca401661fcd7",
     "bin": "just-lsp.exe",
     "checkver": "github",
     "autoupdate": {

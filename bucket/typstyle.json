@@ -1,10 +1,10 @@
 {
-    "version": "0.15.3",
+    "version": "0.15.4",
     "description": "Beautiful and reliable typst code formatter",
     "homepage": "https://github.com/Enter-tainer/typstyle",
     "license": "Apache-2.0 license",
-    "url": "https://github.com/Enter-tainer/typstyle/releases/download/v0.15.3/typstyle-x86_64-pc-windows-msvc.exe",
-    "hash": "840a9ba38bec7f669434743598c1407f3a5d85cf597c1cd3daa657bb842f4049",
+    "url": "https://github.com/Enter-tainer/typstyle/releases/download/v0.15.4/typstyle-x86_64-pc-windows-msvc.exe",
+    "hash": "e88855a78f2fc4582f0fa23a186c022d585657a718179024860e15f25586da3b",
     "bin": [
         [
             "typstyle-x86_64-pc-windows-msvc.exe",
